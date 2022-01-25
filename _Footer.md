@@ -61,9 +61,14 @@ _**Nombre de la versión - Número de la versión - Año de Lanzamiento**_
 
 ***
 ## Bibliografía
+
 * Collado Christian(11 mayo de 2021).Versiones de Android: de la primera a la última versión de Android. Andro4all Recuperado de: andro4all.com Disponible en: https://andro4all.com/guias/android/versiones-android-historia
 * Castellanos Luis.(15 agosto de 2016) Sistemas Operativos Móviles. DTyOC. Recuperado de:dtyoc.com Disponible en: https://dtyoc.com/2016/10/03/sistemas-operativos-moviles/
 * Gonzales Alejandro.(9 Febrero de 2011) ¿Qué es Android?. xatakandroid Recuperado de: xatakandroid.com Disponible en: https://www.xatakandroid.com/sistema-operativo/que-es-android
+* Rus, C. (2016, Octubre). “La evolución de iOS desde sus orígenes: una carrera para ser el mejor sistema operativo móvil de la historia”. APPLESFERA. https://www.applesfera.com/ios/la-evolucion-de-ios-desde-sus-origenes-una-carrera-para-ser-el-mejor-sistema-operativo-movil-de-la-historia
+* NorfiPc. (S.F). “Todas las versiones del sistema operativo iOS de Apple”. https://norfipc.com/celulares/todas-versiones-sistema-operativo-ios-apple.php
+* García, R. (11 de junio, 2021). “Software ¿Qué es iOS? Todo sobre el sistema operativo de Apple”. AdslZone. https://www.adslzone.net/reportajes/software/que-es-ios/
+
 
 
 
