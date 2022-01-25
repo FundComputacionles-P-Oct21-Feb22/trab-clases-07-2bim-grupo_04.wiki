@@ -40,6 +40,7 @@ _**Nombre de la versión - Número de la versión - Año de Lanzamiento**_
 
 ### Versiones del sistema operativo iOS:
 
+iOS es un sistema operativo lanzado y utilizado por Apple. Su nombre proviene de iPhone Operative System. Se trata de un sistema cerrado que no se puede utilizar salvo en dispositivos de marca Apple. 
 
 _**Nombre de la versión - Número de la versión - Año de Lanzamiento**_
 
