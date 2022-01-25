@@ -34,6 +34,27 @@ _**Nombre de la versión - Número de la versión - Año de Lanzamiento**_
 * Pie - versión - 9.0 - fecha de lanzamiento - 6 de agosto de 2018	
 * Android 10 - versión - 10.0 - fecha de lanzamiento - 3 de septiembre de 2019	
 * Android 11 - versión - 11.0 - fecha de lanzamiento - 8 de septiembre de 2020	
-* Android 12 - versión - 12.0 - fecha de lanzamiento - Agosto - septiembre de 2021
+* Android 12 - versión - 12.0 - fecha de lanzamiento - septiembre de 2021
+
+***
+
+### Versiones del sistema operativo iOS:
+
+
+_**Nombre de la versión - Número de la versión - Año de Lanzamiento**_
+
+* iPhone OS 1.0 - OS X – fecha de lanzamiento - 29 de junio del 2007
+* iPhone OS 2.0 – fecha de lanzamiento - 11 de julio del 2008
+* iPhone OS 3 - fecha de lanzamiento - 17 de junio de 2009
+* iOS 4 - fecha de lanzamiento - 21 de junio de 2010
+* iOS 5 - fecha de lanzamiento - 12 de octubre de 2011
+* iOS 6 - fecha de lanzamiento - 19 de septiembre de 2012
+* iOS 7 - fecha de lanzamiento - 18 de septiembre de 2013
+* iOS 8 - fecha de lanzamiento - 17 de septiembre de 2014
+* iOS 9 - fecha de lanzamiento - 16 de septiembre del 2015
+* iOS 10 - fecha de lanzamiento - 13 de septiembre del 2016
+* iOS 11 - fecha de lanzamiento - 19 de septiembre de 2017
+* iOS 12 - fecha de lanzamiento - 17 de septiembre de 2018
+* iOS 13 - fecha de lanzamiento - 19 de septiembre de 2019
 
 ***
