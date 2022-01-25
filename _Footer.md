@@ -12,7 +12,8 @@ Un sistemas operativo móvil, al igual que un sistema operativo de un ordenador,
 ***
 
 ### Versiones del sistema operativo Android:
-	
+
+Android es un sistema operativo de dispositivos móviles, una de las principales características es que esta basado en Linux	
 
 _**Nombre de la versión - Número de la versión - Año de Lanzamiento**_
 
@@ -59,3 +60,11 @@ _**Nombre de la versión - Número de la versión - Año de Lanzamiento**_
 * iOS 13 - fecha de lanzamiento - 19 de septiembre de 2019
 
 ***
+## Bibliografía
+* Collado Christian(11 mayo de 2021).Versiones de Android: de la primera a la última versión de Android. Andro4all Recuperado de: andro4all.com Disponible en: https://andro4all.com/guias/android/versiones-android-historia
+* Castellanos Luis.(15 agosto de 2016) Sistemas Operativos Móviles. DTyOC. Recuperado de:dtyoc.com Disponible en: https://dtyoc.com/2016/10/03/sistemas-operativos-moviles/
+* Gonzales Alejandro.(9 Febrero de 2011) ¿Qué es Android?. xatakandroid Recuperado de: xatakandroid.com Disponible en: https://www.xatakandroid.com/sistema-operativo/que-es-android
+
+
+
+
